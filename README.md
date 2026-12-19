@@ -94,7 +94,7 @@ dsh plugin --profile web add /path/to/harness-lingo-translator
 https://cdn.jsdelivr.net/gh/sakemo12/harness-lingo-translator@main/market/index.json
 ```
 
-索引格式、各市场渠道与提交材料见 [market/README.md](market/README.md)。
+索引内容见仓库的 [market/index.json](market/index.json)。
 
 > [!IMPORTANT]
 > 安装或升级后请重启 DSH；宿主半加载后才会写入本地翻译缓存。
@@ -121,15 +121,7 @@ https://cdn.jsdelivr.net/gh/sakemo12/harness-lingo-translator@main/market/index.
 
 ## 开发
 
-```sh
-pnpm install
-pnpm test        # 180 个用例
-pnpm run lint
-pnpm run verify:self-contained
-pnpm pack
-```
-
-结构（简）：
+测试、lint、CI 等开发文件只保留在本地，不随仓库同步。源码结构（简）：
 
 - `index.mjs` — 宿主入口
 - `lib/engine.mjs` — 提示词、HTTP 调用、并发与占位符校验
@@ -137,7 +129,6 @@ pnpm pack
 - `lib/cache.mjs` — 按工作区缓存
 - `client/index.js` — 手写客户端：DOM、遮罩、缓存、悬停、高度固定、设置页
 - `scripts/migrate-profile.mjs` — 1.14.0 迁移
-- `test/*.test.mjs` — Node test / jsdom / loopback HTTP
 
 ## License
 

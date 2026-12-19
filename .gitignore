@@ -1,3 +1,20 @@
+# Only the plugin install/run payload is tracked in this repository
+# (the npm `files` set in package.json, plus market/index.json and this file).
+# Everything listed below is development-only and stays on the local machine.
+/.github/
+/AGENTS.md
+/CONTRIBUTING.md
+/PRIVACY.md
+/SECURITY.md
+/.editorconfig
+/pnpm-lock.yaml
+/pnpm-workspace.yaml
+/scripts/*
+!/scripts/migrate-profile.mjs
+/test/
+/market/README.md
+/market/listing.json
+
 # Dependencies and package artifacts
 node_modules/
 .pnpm-store/

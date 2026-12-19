@@ -94,7 +94,7 @@ Open **Plugins → Discover** (enable the official experimental custom-market bu
 https://cdn.jsdelivr.net/gh/sakemo12/harness-lingo-translator@main/market/index.json
 ```
 
-Index format, every marketplace channel and the submission artifacts live in [market/README.md](market/README.md).
+The index itself lives in [market/index.json](market/index.json).
 
 > [!IMPORTANT]
 > Restart DSH after installing or upgrading; the host half must load before it writes the local translation cache.
@@ -121,15 +121,7 @@ The browser walks only the DOM inside the conversation flow column (`div.EvIC1a_
 
 ## Development
 
-```sh
-pnpm install
-pnpm test        # 180 cases
-pnpm run lint
-pnpm run verify:self-contained
-pnpm pack
-```
-
-Structure (short):
+Tests, lint, CI and the other development files stay on the local machine and are not synced to this repository. Structure (short):
 
 - `index.mjs` — host entry
 - `lib/engine.mjs` — prompts, HTTP call, concurrency and placeholder verification
@@ -137,7 +129,6 @@ Structure (short):
 - `lib/cache.mjs` — per-workspace cache
 - `client/index.js` — hand-written client: DOM, masking, cache, hover, height pinning, settings page
 - `scripts/migrate-profile.mjs` — 1.14.0 migration
-- `test/*.test.mjs` — Node test / jsdom / loopback HTTP
 
 ## License
 

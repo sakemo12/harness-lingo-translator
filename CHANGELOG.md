@@ -17,6 +17,14 @@
 
 ## [Unreleased]
 
+### Changed
+
+- The GitHub repository now tracks only the plugin install/run payload: the
+  npm `files` set (21 files), `market/index.json`, `.gitignore` and
+  `.gitattributes`. Tests, CI workflows, dev scripts, docs beyond what npm
+  ships, and lockfiles stay on the local machine (gitignored, no longer
+  tracked). No runtime change.
+
 ## [1.15.1] - 2026-11-28
 
 ### Changed
